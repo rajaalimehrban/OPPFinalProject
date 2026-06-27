@@ -1,0 +1,26 @@
+GROUP|[Group] Friends|ali|hi friends|2025-12-29 12:49:51|true
+GROUP|[Group] Friends|ali|hi friends|2025-12-29 12:49:51|true
+GROUP|[Group] Friends|ali|how are you?|2025-12-29 12:49:55|true
+GROUP|[Group] Friends|ali|how are you?|2025-12-29 12:49:55|true
+GROUP|[Group] Friends|meesam|i am f9|2025-12-29 12:50:01|false
+GROUP|[Group] Friends|taha|im fine guys|2025-12-29 12:50:03|false
+GROUP|[Group] Friends|ali|are we meeting tonight at 9:00|2025-12-29 12:50:21|true
+GROUP|[Group] Friends|ali|are we meeting tonight at 9:00|2025-12-29 12:50:21|true
+GROUP|[Group] Friends|ali|???|2025-12-29 12:50:25|true
+GROUP|[Group] Friends|ali|???|2025-12-29 12:50:25|true
+GROUP|[Group] Friends|taha|I hope for positive outcome of this project|2025-12-29 12:50:29|false
+GROUP|[Group] Friends|ali|me too|2025-12-29 12:50:44|true
+GROUP|[Group] Friends|ali|me too|2025-12-29 12:50:44|true
+GROUP|[Group] Friends|meesam|inshallah|2025-12-29 12:50:46|false
+PRIVATE|meesam|ali|do you have laptop?|2025-12-29 12:51:07|true
+PRIVATE|taha|ali|hey i have your ring|2025-12-29 12:51:16|true
+PRIVATE|taha|ali|i will give it back after OPP exam|2025-12-29 12:51:32|true
+PRIVATE|meesam|meesam|yes i have one dell latitude 5400 16 gb ram 256 gb ssd core i5 8th generation|2025-12-29 12:51:48|false
+PRIVATE|meesam|ali|ohh very nice|2025-12-29 12:52:00|true
+PRIVATE|meesam|meesam|why are you asking btw?|2025-12-29 12:52:05|false
+PRIVATE|meesam|ali|i reallly like your laptop|2025-12-29 12:52:12|true
+PRIVATE|taha|taha|sure,will be waiting|2025-12-29 12:52:15|false
+PRIVATE|meesam|ali|i want to buy one too|2025-12-29 12:52:18|true
+PRIVATE|meesam|meesam|you can take it evrything which is mine is yours also|2025-12-29 12:52:30|false
+PRIVATE|taha|taha|mat chat system|2025-12-29 12:52:49|false
+GROUP|[Group] Friends|taha|inshAllah|2025-12-29 12:53:00|false
